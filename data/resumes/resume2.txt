@@ -1,0 +1,27 @@
+Sneha Reddy
+
+Email: [sneha.ai@example.com](mailto:sneha.ai@example.com)
+
+Education:
+B.Tech in Artificial Intelligence & Machine Learning
+
+Skills:
+Python, NLP, TensorFlow, Deep Learning, Machine Learning, Pandas, NumPy, Scikit-learn, Flask
+
+Experience:
+
+* Built NLP systems for text classification
+* Worked on chatbot and resume screening applications
+* Developed deep learning models using TensorFlow
+* Experience with REST APIs and Flask deployment
+
+Projects:
+
+* Resume Screening System
+* Sentiment Analysis Tool
+* AI Chatbot Assistant
+
+Certifications:
+
+* Deep Learning Specialization
+* NLP with Python

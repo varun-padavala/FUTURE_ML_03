@@ -1,0 +1,26 @@
+Kiran Kumar
+
+Email: [kiran.web@example.com](mailto:kiran.web@example.com)
+
+Education:
+B.Tech in Information Technology
+
+Skills:
+HTML, CSS, JavaScript, React, NodeJS, ExpressJS, MongoDB
+
+Experience:
+
+* Developed responsive frontend applications
+* Built web interfaces using React
+* Worked on authentication and API integration
+* Experience in UI/UX optimization
+
+Projects:
+
+* E-commerce Web App
+* Portfolio Website
+* Chat Application
+
+Certifications:
+
+* Frontend Development Bootcamp

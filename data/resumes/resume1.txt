@@ -1,0 +1,27 @@
+Aman Verma
+
+Email: [aman.ds@example.com](mailto:aman.ds@example.com)
+
+Education:
+B.Tech in Computer Science Engineering
+
+Skills:
+Python, Machine Learning, SQL, Pandas, NumPy, Scikit-learn, Data Visualization, Deep Learning
+
+Experience:
+
+* Developed predictive analytics models for customer retention
+* Built machine learning pipelines using Scikit-learn
+* Worked on data preprocessing and feature engineering
+* Experience with SQL databases and dashboard reporting
+
+Projects:
+
+* Customer Churn Prediction
+* Sales Forecasting System
+* Fraud Detection Model
+
+Certifications:
+
+* Data Science with Python
+* Machine Learning Certification
